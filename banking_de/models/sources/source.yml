@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: banking_raw
+    database: BANKING_WH
+    schema: RAW
+    tables:
+      - name: raw_customers
+      - name: raw_accounts
+      - name: raw_transactions
+      - name: raw_atm_transactions
+      - name: raw_branches
+      - name: raw_credit_cards
+      - name: raw_employees
+      - name: raw_fraud_alerts
+      - name: raw_kyc_documents
+      - name: raw_loans

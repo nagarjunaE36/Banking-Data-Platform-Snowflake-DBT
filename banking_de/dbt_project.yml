@@ -1,0 +1,30 @@
+name: 'banking_de'
+version: '1.0.0'
+
+profile: 'banking_de'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  banking_de:
+    staging:
+      +schema: SILVER
+      +materialized: incremental
+    
+    marts:
+      +schema: GOLD
+      +materialized: table
+
+data_tests:
+  banking_de:
+    +store_failures: true
+    +schema: QUARANTINE

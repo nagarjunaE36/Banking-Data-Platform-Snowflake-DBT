@@ -1,0 +1,23 @@
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+.user.yml
+
+# Credentials & env files (NEVER commit Snowflake passwords/keys)
+profiles.yml
+.env
+*.pem
+*.p8
+
+# Python / Virtual Environments
+dbt_env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db

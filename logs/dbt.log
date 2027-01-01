@@ -1,0 +1,112 @@
+[0m19:13:59.765068 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E88C613380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E88A200550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E88F05F890>]}
+
+
+============================== 19:13:59.772104 | f4953d79-4a08-4973-a207-c98a44fa8eb9 ==============================
+[0m19:13:59.772104 [info ] [MainThread]: Running with dbt=1.12.8
+[0m19:13:59.773250 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\nagme\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init banking_de', 'log_path': 'logs'}
+[0m19:13:59.841469 [debug] [MainThread]: Starter project path: C:\Users\nagme\Desktop\Projects\MyData36\Banking_DBT_Snowflake\dbt_env\Lib\site-packages\dbt\include\starter_project
+[0m19:13:59.889418 [info ] [MainThread]: Setting up your profile.
+[0m19:14:10.896454 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:14:10.896937 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:14:10.897244 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:15:17.111455 [info ] [MainThread]: Profile banking_de written to C:\Users\nagme\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m19:15:17.117134 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m19:15:17.118280 [info ] [MainThread]: dbt version: 1.12.8
+[0m19:15:17.118879 [info ] [MainThread]: python version: 3.14.0
+[0m19:15:17.119446 [info ] [MainThread]: python path: C:\Users\nagme\Desktop\Projects\MyData36\Banking_DBT_Snowflake\dbt_env\Scripts\python.exe
+[0m19:15:17.119991 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m19:15:17.220232 [info ] [MainThread]: Using profiles dir at C:\Users\nagme\.dbt
+[0m19:15:17.220970 [info ] [MainThread]: Using profiles.yml file at C:\Users\nagme\.dbt\profiles.yml
+[0m19:15:17.221561 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\nagme\Desktop\Projects\MyData36\Banking_DBT_Snowflake\banking_de\dbt_project.yml
+[0m19:15:17.224721 [info ] [MainThread]: adapter type: snowflake
+[0m19:15:17.225593 [info ] [MainThread]: adapter version: 1.12.6
+[0m19:15:17.347919 [info ] [MainThread]: Configuration:
+[0m19:15:17.348661 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m19:15:17.349109 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m19:15:17.349559 [info ] [MainThread]: Required dependencies:
+[0m19:15:17.349984 [debug] [MainThread]: Executing "git --help"
+[0m19:15:17.406606 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:15:17.407161 [debug] [MainThread]: STDERR: "b''"
+[0m19:15:17.407607 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:15:17.408257 [info ] [MainThread]: Connection:
+[0m19:15:17.409100 [info ] [MainThread]:   account: DFHOWWB-MD83488
+[0m19:15:17.409713 [info ] [MainThread]:   user: NAGARJUNA
+[0m19:15:17.410255 [info ] [MainThread]:   database: BANKING_WH
+[0m19:15:17.410858 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m19:15:17.411500 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m19:15:17.412091 [info ] [MainThread]:   schema: RAW
+[0m19:15:17.412487 [info ] [MainThread]:   authenticator: None
+[0m19:15:17.412893 [info ] [MainThread]:   oauth_client_id: None
+[0m19:15:17.413302 [info ] [MainThread]:   query_tag: None
+[0m19:15:17.414238 [info ] [MainThread]:   client_session_keep_alive: False
+[0m19:15:17.414845 [info ] [MainThread]:   host: None
+[0m19:15:17.415656 [info ] [MainThread]:   port: None
+[0m19:15:17.416314 [info ] [MainThread]:   proxy_host: None
+[0m19:15:17.416982 [info ] [MainThread]:   proxy_port: None
+[0m19:15:17.417553 [info ] [MainThread]:   protocol: None
+[0m19:15:17.417969 [info ] [MainThread]:   connect_retries: 1
+[0m19:15:17.418457 [info ] [MainThread]:   connect_timeout: None
+[0m19:15:17.419030 [info ] [MainThread]:   retry_on_database_errors: False
+[0m19:15:17.419447 [info ] [MainThread]:   retry_all: False
+[0m19:15:17.420015 [info ] [MainThread]:   insecure_mode: False
+[0m19:15:17.420579 [info ] [MainThread]:   revocation_check_mode: None
+[0m19:15:17.421486 [info ] [MainThread]:   reuse_connections: True
+[0m19:15:17.422014 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m19:15:17.422349 [info ] [MainThread]:   workload_identity_provider: None
+[0m19:15:17.423050 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m19:15:17.423832 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m19:15:17.424859 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m19:15:17.847160 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m19:15:17.853629 [debug] [MainThread]: Using snowflake connection "debug"
+[0m19:15:17.854012 [debug] [MainThread]: On debug: select 1 as id
+[0m19:15:17.854259 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:15:19.136349 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.282 seconds
+[0m19:15:19.142057 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m19:15:19.142660 [info ] [MainThread]: [32mAll checks passed![0m
+[0m19:15:19.143174 [info ] [MainThread]: Your new dbt project "banking_de" was created!
+Initialized new project in C:\Users\nagme\Desktop\Projects\MyData36\Banking_DBT_Snowflake\banking_de\banking_de
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:15:19.144914 [debug] [MainThread]: Command `dbt init` succeeded at 19:15:19.144729 after 79.58 seconds
+[0m19:15:19.145320 [debug] [MainThread]: Connection 'debug' was left open.
+[0m19:15:19.145636 [debug] [MainThread]: On debug: Close
+[0m19:15:19.328192 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E88EE769E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E89018D6D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E8900DD150>]}
+[0m19:15:19.329196 [debug] [MainThread]: Flushing usage events
+[0m19:15:21.279923 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:15:28.740644 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000265CE113380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000265CBCF0550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000265D0B5F890>]}
+
+
+============================== 19:15:28.747046 | 386a6e66-6d2e-41c0-9092-253c5cc3a807 ==============================
+[0m19:15:28.747046 [info ] [MainThread]: Running with dbt=1.12.8
+[0m19:15:28.748231 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\nagme\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m19:15:28.789311 [info ] [MainThread]: dbt version: 1.12.8
+[0m19:15:28.789797 [info ] [MainThread]: python version: 3.14.0
+[0m19:15:28.790134 [info ] [MainThread]: python path: C:\Users\nagme\Desktop\Projects\MyData36\Banking_DBT_Snowflake\dbt_env\Scripts\python.exe
+[0m19:15:28.790437 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m19:15:29.131548 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:15:29.132026 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:15:29.132324 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:15:29.311721 [info ] [MainThread]: Using profiles dir at C:\Users\nagme\.dbt
+[0m19:15:29.312958 [info ] [MainThread]: Using profiles.yml file at C:\Users\nagme\.dbt\profiles.yml
+[0m19:15:29.313896 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\nagme\Desktop\Projects\MyData36\Banking_DBT_Snowflake\dbt_project.yml
+[0m19:15:29.314775 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m19:15:29.315999 [debug] [MainThread]: Command `dbt debug` failed at 19:15:29.315846 after 0.76 seconds
+[0m19:15:29.316394 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000265D1749E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000265D1BAD370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000265D1757BD0>]}
+[0m19:15:29.316762 [debug] [MainThread]: Flushing usage events
+[0m19:15:30.691773 [debug] [MainThread]: An error was encountered while trying to flush usage events

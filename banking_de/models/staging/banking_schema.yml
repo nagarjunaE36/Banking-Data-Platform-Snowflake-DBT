@@ -1,0 +1,243 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Cleaned and deduplicated customer master records in the Silver layer."
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+      - name: gender
+        data_tests:
+          - accepted_values:
+              values: ['M', 'F', 'UNKNOWN']
+      - name: phone
+        data_tests:
+          - not_null:
+              config:
+                severity: warn
+      - name: email
+        data_tests:
+          - not_null:
+              config:
+                severity: warn
+
+  - name: stg_accounts
+    description: "Cleaned and deduplicated account records."
+    columns:
+      - name: account_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+              config:
+                severity: warn
+      - name: amount
+        data_tests:
+          - not_null
+
+  - name: stg_branches
+    description: "Cleaned and deduplicated branch activity records."
+    columns:
+      - name: branch_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+              config:
+                severity: warn
+      - name: account_id
+        data_tests:
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+              config:
+                severity: warn
+      - name: amount
+        data_tests:
+          - not_null
+
+  - name: stg_transactions
+    description: "Cleaned and deduplicated core banking transactions."
+    columns:
+      - name: transaction_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+              config:
+                severity: warn
+      - name: account_id
+        data_tests:
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+              config:
+                severity: warn
+      - name: amount
+        data_tests:
+          - not_null
+
+  - name: stg_employees
+    description: "Cleaned and deduplicated employee records."
+    columns:
+      - name: employee_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+              config:
+                severity: warn
+      - name: account_id
+        data_tests:
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+              config:
+                severity: warn
+      - name: amount
+        data_tests:
+          - not_null
+
+  - name: stg_atm_transactions
+    description: "Cleaned and deduplicated ATM transaction records."
+    columns:
+      - name: atm_txn_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+              config:
+                severity: warn
+      - name: account_id
+        data_tests:
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+              config:
+                severity: warn
+      - name: amount
+        data_tests:
+          - not_null
+
+  - name: stg_credit_cards
+    description: "Cleaned and deduplicated card records."
+    columns:
+      - name: card_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+              config:
+                severity: warn
+      - name: account_id
+        data_tests:
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+              config:
+                severity: warn
+      - name: amount
+        data_tests:
+          - not_null
+
+  - name: stg_fraud_alerts
+    description: "Cleaned and deduplicated fraud alert records."
+    columns:
+      - name: alert_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+              config:
+                severity: warn
+      - name: account_id
+        data_tests:
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+              config:
+                severity: warn
+      - name: amount
+        data_tests:
+          - not_null
+
+  - name: stg_loans
+    description: "Cleaned and deduplicated loan records."
+    columns:
+      - name: loan_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+              config:
+                severity: warn
+      - name: account_id
+        data_tests:
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+              config:
+                severity: warn
+      - name: amount
+        data_tests:
+          - not_null
+
+  - name: stg_kyc_documents
+    description: "Cleaned and deduplicated KYC document records."
+    columns:
+      - name: document_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+              config:
+                severity: warn
+      - name: account_id
+        data_tests:
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+              config:
+                severity: warn
+      - name: amount
+        data_tests:
+          - not_null
